@@ -1,0 +1,117 @@
+/* table */
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    font-size: 14px;
+}
+
+.styled-table thead {
+    background: #f5f7fa;
+}
+
+.styled-table th {
+    padding: 12px 10px;
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.styled-table td {
+    padding: 10px 10px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.styled-table tr:hover {
+    background: #f9fbff;
+}
+/* Прогресс-бар */
+
+.progress-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 200px;
+}
+
+.progress-entity {
+    font-weight: 600;
+    color: #1f3b66;
+    font-size: 13px;
+}
+
+.progress-numbers {
+    font-size: 12px;
+    color: #6b6b6b;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background: #eef1f5;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #4a90e2, #6bb6ff);
+    width: 0;
+    transition: width 0.4s ease;
+}
+
+/* tag */
+.domain-tag {
+    display: inline-flex;
+    align-items: center;
+    background: #e8f1ff;
+    color: #2a4f8a;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    margin-right: 4px;
+    gap: 4px;
+}
+
+.domain-remove {
+    cursor: pointer;
+    font-weight: bold;
+    color: #c0392b;
+    margin-left: 4px;
+}
+
+.domain-remove:hover {
+    color: #e74c3c;
+}
+
+/* table action */
+.domain-add-btn,
+.migration-delete-btn {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.domain-add-btn {
+    background: #4a90e2;
+    color: #fff;
+}
+
+.domain-add-btn:hover {
+    background: #3b7ac2;
+}
+
+.migration-delete-btn {
+    background: #e74c3c;
+    color: #fff;
+}
+
+.migration-delete-btn:hover {
+    background: #c0392b;
+}

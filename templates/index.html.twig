@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Bitrix24 CRM Migrator</title>
+    <link rel="stylesheet" href="/assets/css/main.css">
+    <link rel="stylesheet" href="/assets/css/toast.css">
+    <link rel="stylesheet" href="/assets/css/table.css">
+
+    <script src="/assets/js/ExportUIController.js"></script>
+    <script src="/assets/js/ImportUIController.js"></script>
+    <script src="/assets/js/ToastManager.js"></script>
+    <script src="/assets/js/MigratorUI.js"></script>
+    <script src="/assets/js/TableRenderer.js"></script>
+
+    <script src="https://api.bitrix24.com/api/v1/"></script>
+</head>
+<body>
+<div class="tabs">
+    <div class="tab active" data-tab="export">Экспорт</div>
+    <div class="tab" data-tab="import">Импорт</div>
+</div>
+
+<div class="content">
+    <div id="export" class="tab-content">
+        <div class="block card">
+            <h2>Создание миграции</h2>
+            <p>Нажмите кнопку, чтобы создать новый экспорт CRM данных.</p>
+            <button id="createExportBtn" class="btn primary">Создать экспорт</button>
+            <div id="exportResult"></div>
+            <div id="exportStatus" style="display: none"></div>
+        </div>
+
+        <div class="block card">
+            <h2>История экспорта</h2>
+            <div id="exportTable"></div>
+        </div>
+    </div>
+
+    <div id="import" class="tab-content hidden">
+        <div class="block card">
+            <h2>Импорт миграции</h2>
+            <p>Введите ключ миграции, полученный с другого портала.</p>
+            <input type="text" id="migrationKey" placeholder="Введите ключ миграции" class="input">
+            <button id="startImportBtn" class="btn primary">Начать импорт</button>
+            <div id="importResult"></div>
+            <div class="block card">
+                <h2>История импорта</h2>
+                <div id="importTable"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="toast-container"></div>
+
+<script>
+    BX24.init(function () {
+        const migratorUI = new MigratorUI(BX24.getDomain());
+        migratorUI.init();
+    });
+</script>
+</body>
+</html>

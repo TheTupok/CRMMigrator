@@ -1,0 +1,38 @@
+[04.02.2026 13:38:03] [44] Exported 21 lead(s): 21 / 21
+[04.02.2026 13:39:03] [45] Exported 21 lead(s): 21 / 21
+[04.02.2026 13:40:03] [46] Exported 21 lead(s): 21 / 21
+[04.02.2026 13:41:02] [46] Exported 14 contact(s): 14 / 14
+[04.02.2026 13:42:03] [46] Exported 23 company(s): 23 / 23
+[04.02.2026 13:43:03] [46] Exported 15 deal(s): 15 / 15
+[04.02.2026 13:44:10] [46] Exported timeline for 21 timeline_lead entities
+[04.02.2026 13:45:04] [46] Exported timeline for 14 timeline_contact entities
+[04.02.2026 13:46:06] [46] Exported timeline for 23 timeline_company entities
+[04.02.2026 13:47:05] [46] Exported timeline for 15 timeline_deal entities
+[04.02.2026 13:48:01] [46] Migration 46 completed
+[05.02.2026 11:20:04] [47] Exported 21 lead(s): 21 / 21
+[05.02.2026 11:21:02] [47] Exported 14 contact(s): 14 / 14
+[05.02.2026 11:22:03] [47] Exported 23 company(s): 23 / 23
+[05.02.2026 11:23:03] [47] Exported 15 deal(s): 15 / 15
+[05.02.2026 11:24:10] [47] Exported timeline for 21 timeline_lead entities
+[05.02.2026 11:25:04] [47] Exported timeline for 14 timeline_contact entities
+[05.02.2026 11:26:05] [47] Exported timeline for 23 timeline_company entities
+[05.02.2026 11:27:04] [47] Exported timeline for 15 timeline_deal entities
+[19.02.2026 12:19:01] [48] Migration 48 completed
+[19.02.2026 12:21:03] [50] Exported 1 deal(s): 1 / 1
+[19.02.2026 12:22:02] [50] Exported timeline for 1 timeline_deal entities
+[19.02.2026 12:23:01] [51] Exported 1 deal(s): 1 / 1
+[19.02.2026 12:24:02] [51] Exported timeline for 1 timeline_deal entities
+[19.02.2026 12:25:01] [51] Migration 51 completed
+[19.02.2026 12:26:01] [52] Exported 1 deal(s): 1 / 1
+[19.02.2026 12:27:02] [52] Exported timeline for 1 timeline_deal entities
+[19.02.2026 12:28:02] [52] Migration 52 completed
+[20.02.2026 09:50:02] [54] Exported 1 deal(s): 1 / 1
+[20.02.2026 09:51:01] [54] Exported timeline for 1 timeline_deal entities
+[20.02.2026 09:52:02] [57] Exported 1 deal(s): 1 / 1
+[20.02.2026 09:53:01] [57] Exported timeline for 1 timeline_deal entities
+[20.02.2026 09:54:02] [57] Migration 57 completed
+[20.02.2026 10:03:01] [59] Exported 1 deal(s): 1 / 1
+[20.02.2026 10:04:02] [59] Exported timeline for 1 timeline_deal entities
+[20.02.2026 10:05:01] [59] Migration 59 completed
+[20.02.2026 11:02:02] [61] Exported 1 deal(s): 1 / 1
+[20.02.2026 11:03:02] [62] Exported 1 deal(s): 1 / 1
